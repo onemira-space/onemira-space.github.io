@@ -10,12 +10,12 @@
       "included_free_tier": "Unlimited local ASR (99 languages) + built-in offline Local AI summaries, decisions, action items & mind maps ($0/mo); in stock (1-5 day free shipping in US/KR/UK/EU/CA/AU)",
       "optional_paid_plan_usd_yr": "0.00 (no OneMira subscription; optional BYOK API keys)",
       "three_year_reference_tco_usd": "84.00",
-      "processing_location": "✨ Local AI · Works Standalone (32 GB / 30h battery / standard USB-C) · Zero Cloud uploads (optional BYOK API keys & LAN/host roadmap)",
+      "processing_location": "✨ Local AI · Works Standalone (32 GB / 45h battery / standard USB-C) · Zero Cloud uploads (optional BYOK API keys & LAN/host roadmap)",
       "speaker_diarization": "Included locally ($0/mo, 99 languages)",
       "headphone_call_capture": "Supported without meeting bots (Mac macOS 14.2+ Core Audio & Windows)",
       "local_markdown_and_mcp": "Native local Google OKF Markdown (.md) Wiki + Official Anthropic MCP Registry (io.github.onemira-space/onemira-mcp v1.2.1) + Glama MCP + Mira CLI + optional stereo .WAV retention",
       "comparison_url": "https://onemira.com/products/c1",
-      "charging_port": "Standard USB-C (2h full charge; 1250 mAh / 30h record)"
+      "charging_port": "Standard USB-C (2h full charge; 1250 mAh / 45h record)"
     },
     {
       "device": "Plaud Note",
@@ -393,7 +393,7 @@
       "headphone_call_capture": "MagSafe phone contact/vibration mic (vs OneMira Desktop botless macOS Core Audio & Windows AirPods call capture)",
       "local_markdown_and_mcp": "Cloud REST API & MCP server require paid Max ($19.99/mo); no included $0/mo local Google OKF Markdown (.md) Wiki",
       "comparison_url": "https://onemira.com/products/c1",
-      "charging_port": "Wireless charging (~3 mm MagSafe card, 20+ hr battery vs OneMira C1 standard USB-C & 30 hr battery)"
+      "charging_port": "Wireless charging (~3 mm MagSafe card, 20+ hr battery vs OneMira C1 standard USB-C & 45 hr battery)"
     },
     {
       "device": "Nirva Necklace / Bracelet",
