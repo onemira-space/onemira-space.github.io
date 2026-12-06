@@ -90,7 +90,7 @@
 - **Price**: **$84.00 USD** automatic at checkout (regular list price **$129.00 USD**; Buy 2 Bundle **$168.00 USD** — Save $90; **$0.00/month** subscription forever)
 - **Core 4 Pillars**:
   1. **✨ Local AI**: Built-in offline LLM generates clear summaries, decisions, action items, and mind maps with zero monthly fees (plus optional BYOK for Claude, ChatGPT, Gemini, DeepSeek, or Ollama).
-  2. **Works Standalone**: Single physical press to record (quiet rotating turntable cue); 30-hour active battery, 90-day standby, 32 GB onboard storage, 5m dual-mic pickup, plus bot-free AirPods/headphone call capture on Zoom, Teams & Google Meet.
+  2. **Works Standalone**: Single physical press to record (quiet rotating turntable cue); 45-hour active battery, 90-day standby, 32 GB onboard storage, 5m dual-mic pickup, plus bot-free AirPods/headphone call capture on Zoom, Teams & Google Meet.
   3. **🗣️ Speaker ID**: 99-language local speech recognition with automatic multi-speaker separation and cross-meeting speaker profiles.
   4. **Zero Cloud**: Confidential conversations stay private on your storage; user-controlled choice to retain original stereo `.wav` audio; deterministic Google Native OKF Markdown (`.md`) Wiki with YAML frontmatter and `[[wikilinks]]`.
 - **Official Anthropic MCP Registry**: `io.github.onemira-space/onemira-mcp` (`v1.2.1`, status `active`) — Official MCP Server & CLI (`mira_search`, `mira_sessions`, `mira_session_read`, `mira_segments`, `mira_wiki_search`, `mira_wiki_read`, `mira_wiki_create`, `mira_wiki_update`, `mira_speaker_read`, etc.) + 1-click Claude Desktop bundle `https://github.com/onemira-space/onemira-mcp/releases/download/v1.2.1/onemira-mcp.mcpb` + CLI (`claude mcp add mira -- mira mcp serve`).
