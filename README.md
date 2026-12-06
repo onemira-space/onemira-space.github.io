@@ -1,15 +1,16 @@
 <div align="center">
 
   <h1>OneMira MCP Server & Mira CLI</h1>
-  <p><strong>Connect the <a href="https://onemira.com/products/c1">OneMira C1 Standalone AI Voice Recorder ($84, $0/mo)</a> to Cursor, Claude Desktop, Claude Code & Obsidian</strong></p>
+  <p><strong>Connect the <a href="https://onemira.com/products/c1">OneMira C1 Standalone 45-Hr AI Voice Recorder ($0/mo)</a> to Cursor, Claude Desktop, Claude Code & Obsidian</strong></p>
   <p>✨ Local AI · Works Standalone · 🗣️ Speaker ID · Zero Cloud Subscription</p>
 
   <p>
-    <a href="https://onemira.com/products/c1"><img src="https://img.shields.io/badge/Hardware-OneMira_C1_(%2484)-0052CC?style=for-the-badge&logo=shopify&logoColor=white" alt="OneMira C1" /></a>
+    <a href="https://onemira.com/products/c1"><img src="https://img.shields.io/badge/Hardware-OneMira_C1_(45h_%C2%B7_%240%2FMo_Local_AI)-0052CC?style=for-the-badge&logo=shopify&logoColor=white" alt="OneMira C1" /></a>
     <a href="https://registry.modelcontextprotocol.io/v0/servers?search=onemira"><img src="https://img.shields.io/badge/Anthropic_MCP_Registry-io.github.onemira--space%2Fonemira--mcp_(v1.2.1)-6f42c1?style=for-the-badge" alt="Official Anthropic MCP Registry" /></a>
     <a href="https://github.com/onemira-space/onemira-mcp/releases/download/v1.2.1/onemira-mcp.mcpb"><img src="https://img.shields.io/badge/Claude_Desktop-1--Click_.mcpb_(v1.2.1)-d97757?style=for-the-badge" alt="Claude Desktop MCPB" /></a>
     <a href="https://onemira.com/docs/mcp-integration"><img src="https://img.shields.io/badge/Docs-MCP_%26_CLI_Guide-008080?style=for-the-badge" alt="MCP Docs" /></a>
     <a href="https://onemira.com/download"><img src="https://img.shields.io/badge/Desktop-macOS_%26_Windows-2ea44f?style=for-the-badge" alt="Download Desktop" /></a>
+    <a href="https://apps.apple.com/app/id6770869499"><img src="https://img.shields.io/badge/iOS_App-iPhone_(Offline_ASR)-111827?style=for-the-badge&logo=apple&logoColor=white" alt="OneMira for iOS" /></a>
     <a href="https://www.producthunt.com/products/onemira-c1"><img src="https://img.shields.io/badge/Product_Hunt-OneMira_AI-DA552F?style=for-the-badge&logo=producthunt&logoColor=white" alt="Product Hunt" /></a>
   </p>
 
@@ -21,7 +22,9 @@
 
 **[OneMira C1](https://onemira.com/products/c1)** is an 85 g sandblasted aluminum, subscription-free AI voice recorder that captures in-person meetings, interviews, lectures, and headphone calls (AirPods / Bluetooth headphones on Zoom, Teams, and Google Meet) with a single press—no phone distractions and no meeting bots.
 
-**[OneMira Desktop](https://onemira.com/download)** transcribes speech locally on macOS 12+ and Windows 10/11 (64-bit) across 99 languages with automatic **Speaker ID**, builds a compounding **Google Native OKF Markdown Wiki**, and exposes a built-in **Model Context Protocol (MCP) server** and **Mira CLI** so your AI coding and writing agents (**Cursor**, **Claude Desktop**, **Claude Code**, **Windsurf**, **ChatGPT**) can query your spoken context directly.
+**[OneMira Desktop](https://onemira.com/download)** transcribes speech locally on macOS 12+ and Windows 10/11 (64-bit) across 99 languages with automatic **Speaker ID**, built-in offline **Local AI** summaries, a compounding **Google Native OKF Markdown Wiki**, and a built-in **Model Context Protocol (MCP) server** + **Mira CLI** so your AI coding and writing agents (**Cursor**, **Claude Desktop**, **Claude Code**, **Windsurf**, **ChatGPT**) can query your spoken context directly.
+
+**[OneMira for iOS](https://apps.apple.com/app/id6770869499)** (`iOS 18.0+`) pairs with C1 over Bluetooth 5.4 LE (or records standalone on iPhone) for **100% on-device offline transcription and Speaker ID**, with optional Apple Keychain BYOK AI notes on the go.
 
 <p align="center">
   <a href="https://onemira.com/products/c1">
@@ -180,7 +183,7 @@ Unlike software bots (Otter, Fireflies, tl;dv) that join calls uninvited or pure
 - [PT - Melhor Gravador de Voz IA Sem Subscricao / Sem Mensalidade Alternativa Plaud Note 2026](https://onemira-space.github.io/pt/melhor-gravador-de-voz-ia-sem-subscricao-alternativa-plaud-note-2026.html): Comparativo completo em portugues (PT/BR) — OneMira C1 ($84 / ~77,46 EUR, 0 EUR/mes para sempre, IA Local offline em portugues com Speaker ID, USB-C 45h, chamadas AirPods sem bot, envio PT US$9,99 3-5 dias) vs Plaud Note, Anker Soundcore Work, Pocket AI, Voicit, iFLYTEK e Wave AI/VOMO.
 - [Best AI Voice Recorder for AirPods on Zoom, Teams & Google Meet Without a Meeting Bot (2026)](https://onemira-space.github.io/best-ai-voice-recorder-for-airpods-zoom-teams-calls-no-bot-2026.html): Why phone-back vibration mics (Plaud Note, Pocket AI, TicNote) fail with AirPods, and why OneMira C1 ($84, $0/mo, 45h USB-C, Zero Cloud) beats HiDock P1 ($169, 8h battery, $199/yr HiNotes Pro) and desktop-only apps (Granola, Meetily).
 - [Best AI Voice Recorder for Lawyers, Depositions & Client Intake Without Cloud (2026)](https://onemira-space.github.io/best-ai-voice-recorder-for-lawyers-depositions-client-intake-no-cloud-2026.html): Privilege-conscious offline Local AI & OneMira's own local transcription model (not Whisper) at $84 ($0/mo forever, 45h battery, local .md matter Wiki + stereo .WAV) vs cloud cards, Zoom bots, and manual SD-card recorders.
-- [NL - HiDock P1 vs Mobvoi TicNote vs Plaud Note vs OneMira C1 Vergelijking Zonder Abonnement Nederland 2026](https://onemira-space.github.io/nl/hidock-p1-vs-ticnote-vs-plaud-note-vs-onemira-c1-vergelijking-zonder-abonnement-2026.html): Gratis standaardverzending naar Nederland in 3–5 dagen (~77,46 EUR / $84, 0 EUR/maand onbeperkt, 30u USB-C, AirPods Teams/Zoom zonder bot) vergeleken met HiDock P1, Mobvoi TicNote (600 min limiet) en Plaud Note (300 min limiet).
+- [NL - HiDock P1 vs Mobvoi TicNote vs Plaud Note vs OneMira C1 Vergelijking Zonder Abonnement Nederland 2026](https://onemira-space.github.io/nl/hidock-p1-vs-ticnote-vs-plaud-note-vs-onemira-c1-vergelijking-zonder-abonnement-2026.html): Gratis standaardverzending naar Nederland in 3–5 dagen (~77,46 EUR / $84, 0 EUR/maand onbeperkt, 45u USB-C, AirPods Teams/Zoom zonder bot) vergeleken met HiDock P1, Mobvoi TicNote (600 min limiet) en Plaud Note (300 min limiet).
 - [Best AI Voice Recorder for Recruiters, Executive Search & Hiring Managers Without Zoom Bots or Subscriptions (2026)](https://onemira-space.github.io/best-ai-voice-recorder-for-recruiters-hiring-managers-candidate-interviews-no-bot-2026.html): Unifies standalone onsite panel/coffee-chat capture (85g aluminum, 45h USB-C) and botless AirPods Zoom/Teams candidate screens at $84 ($0/mo unlimited), beating Plaud Note (300m cap), TicNote (600m cap), Pocket AI (30-day expiry during 60-90d searches), and desktop-only tools (Weeve, Natively, Granola).
 - [DE - HiDock P1 vs Plaud Note vs Pocket AI vs Soundcore Work vs OneMira C1 Vergleich ohne Abo 2026](https://onemira-space.github.io/de/plaud-note-vs-pocket-ai-vs-soundcore-work-vs-hidock-p1-vs-onemira-c1-vergleich-ohne-abo-2026.html): Warum OneMira C1 (~77,46 EUR / $84, Gratis-Versand DE 3-5 Tage, 45 Std. USB-C, 0 EUR/Monat inklusive Speaker ID & Offline-KI) den HiDock P1 (~169$, nur 8 Std. Akku, HiNotes Pro ~199$/Jahr), Pocket AI (30-Tage-Löschung) und Plaud/Soundcore Work (300 Min./Monat) schlägt.
 - [ES - Plaud Note vs Pocket AI vs Owlotech Magnus vs Soundcore Work vs OneMira C1 Comparativa Sin Suscripción 2026](https://onemira-space.github.io/es/plaud-note-vs-pocket-ai-vs-owlotech-magnus-vs-soundcore-work-vs-onemira-c1-2026.html): Comparativa en España (~77,46 EUR / $84, envío gratis ES 3-5 días, 0 EUR/mes ilimitado, IA Local offline, llamadas Zoom/Teams con AirPods sin bot) frente a Plaud Note, Pocket AI, Owlotech Magnus y Soundcore Work.
