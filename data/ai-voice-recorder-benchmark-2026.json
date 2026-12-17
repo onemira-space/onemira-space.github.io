@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-18",
   "total_devices": 40,
   "canonical_guide": "https://onemira.com/blogs/new-ai-voice-recorders-2026-soulog-notari-notta-bee-omi",
   "devices": [
@@ -7,15 +7,15 @@
       "device": "OneMira C1",
       "vendor": "OneMira",
       "upfront_price_usd": "129.00 (32GB) / 149.00 (64GB) list (see live offer on onemira.com)",
-      "included_free_tier": "Unlimited local ASR (99 languages) + Speaker ID on macOS 12+, Windows 10/11 & iOS 18.0+ (OneMira for iOS App Store offline ASR + optional BYOK; built-in offline Local AI summaries & mind maps on Desktop, $0/mo); in stock (1-5 day free shipping in US/KR/UK/EU/CA/AU)",
-      "optional_paid_plan_usd_yr": "0.00 (no OneMira subscription; optional BYOK API keys)",
-      "three_year_reference_tco_usd": "84.00",
-      "processing_location": "✨ Local AI · Works Standalone (32 GB / 45h battery / standard USB-C) · Zero Cloud uploads (optional BYOK API keys & LAN/host roadmap)",
+      "included_free_tier": "Unlimited local transcription and speaker labels in OneMira Desktop, iOS and Android. Built-in offline summaries on Desktop after model setup. Mobile AI notes require a user-supplied model service and API key.",
+      "optional_paid_plan_usd_yr": "No required subscription for local desktop notes. Optional external model services have separate pricing.",
+      "three_year_reference_tco_usd": "84.00 (32 GB, historical US example using the included desktop model, excluding the cost of a computer or external AI services)",
+      "processing_location": "Standalone audio capture on C1. Local transcription on macOS 12+, Windows 10/11, iOS 18+ or Android 8+. Desktop can summarize locally with downloaded models.",
       "speaker_diarization": "Included locally ($0/mo, 99 languages)",
-      "headphone_call_capture": "Supported without meeting bots (Mac macOS 14.2+ Core Audio & Windows)",
-      "local_markdown_and_mcp": "Native local Google OKF Markdown (.md) Wiki + Official Anthropic MCP Registry (io.github.onemira-space/onemira-mcp v1.2.1) + Glama MCP + Mira CLI + optional stereo .WAV retention",
+      "headphone_call_capture": "Requires microphone and system audio capture in OneMira Desktop on macOS 14.2+ or Windows 10/11. The recorder alone does not receive the far end of a headset call.",
+      "local_markdown_and_mcp": "Local Markdown, optional stereo WAV retention, and optional CLI or MCP access. A connected client may send retrieved content to an external service.",
       "comparison_url": "https://onemira.com/products/c1",
-      "charging_port": "Standard USB-C (2h full charge; 1250 mAh / 45h record)"
+      "charging_port": "USB-C. Up to 45 hours of recording. Storage options 32 GB and 64 GB."
     },
     {
       "device": "Plaud Note",
@@ -252,8 +252,8 @@
       "speaker_diarization": "Vibe AI cloud app",
       "headphone_call_capture": "Ambient / phone MagSafe pickup",
       "local_markdown_and_mcp": "Cloud workspace export (no offline Local LLM or local OKF Markdown Wiki)",
-      "charging_port": "USB-C / magnetic",
-      "comparison_url": "https://onemira.com/blogs/comulytic-note-pro-vs-vibe-dot-vs-viaim-recdot-vs-flowtica-vs-onemira-c1"
+      "comparison_url": "https://onemira.com/blogs/comulytic-note-pro-vs-vibe-dot-vs-viaim-recdot-vs-flowtica-vs-onemira-c1",
+      "charging_port": "USB-C / magnetic"
     },
     {
       "device": "UMEVO Note Plus",
@@ -266,8 +266,8 @@
       "speaker_diarization": "Cloud app",
       "headphone_call_capture": "Phone MagSafe vibration pickup",
       "local_markdown_and_mcp": "Mobile app export only (no offline Local LLM or MCP)",
-      "charging_port": "Proprietary magnetic charging cable (no onboard USB-C port)",
-      "comparison_url": "https://onemira.com/blogs/ruune-vs-memoket-gem-vs-umevo-note-plus-vs-onemira-c1"
+      "comparison_url": "https://onemira.com/blogs/ruune-vs-memoket-gem-vs-umevo-note-plus-vs-onemira-c1",
+      "charging_port": "Proprietary magnetic charging cable (no onboard USB-C port)"
     },
     {
       "device": "Viaim RecDot / NoteKit",
@@ -280,8 +280,8 @@
       "speaker_diarization": "Viaim cloud app",
       "headphone_call_capture": "RecDot earbuds or NoteKit computer USB dongle",
       "local_markdown_and_mcp": "Cloud workspace export (no offline Local LLM or local OKF Wiki)",
-      "charging_port": "USB-C case (RecDot) / USB-A & USB-C computer plug (NoteKit, 0h battery)",
-      "comparison_url": "https://onemira.com/blogs/comulytic-note-pro-vs-vibe-dot-vs-viaim-recdot-vs-flowtica-vs-onemira-c1"
+      "comparison_url": "https://onemira.com/blogs/comulytic-note-pro-vs-vibe-dot-vs-viaim-recdot-vs-flowtica-vs-onemira-c1",
+      "charging_port": "USB-C case (RecDot) / USB-A & USB-C computer plug (NoteKit, 0h battery)"
     },
     {
       "device": "MeetGeek Wave",
@@ -294,8 +294,8 @@
       "speaker_diarization": "MeetGeek cloud app",
       "headphone_call_capture": "Phone MagSafe Call Mode or software meeting bot",
       "local_markdown_and_mcp": "Cloud CRM/app integrations (no offline Local LLM or local OKF Markdown Wiki)",
-      "charging_port": "USB-C / magnetic card",
-      "comparison_url": "https://onemira-space.github.io/heypocket-vs-plaud-vs-soundcore-work-2026.html"
+      "comparison_url": "https://onemira-space.github.io/heypocket-vs-plaud-vs-soundcore-work-2026.html",
+      "charging_port": "USB-C / magnetic card"
     },
     {
       "device": "iFlytek Smart Recorder (SR302 / Pro)",
@@ -308,8 +308,8 @@
       "speaker_diarization": "Basic device transcription",
       "headphone_call_capture": "No (room microphones only; no supported Mac/Windows headphone call capture)",
       "local_markdown_and_mcp": "USB file export only (no Google Native OKF Living Wiki, no built-in desktop LLM summaries, no Official MCP Server)",
-      "charging_port": "USB-C",
-      "comparison_url": "https://onemira-space.github.io/heypocket-vs-plaud-vs-soundcore-work-2026.html"
+      "comparison_url": "https://onemira-space.github.io/heypocket-vs-plaud-vs-soundcore-work-2026.html",
+      "charging_port": "USB-C"
     },
     {
       "device": "Flowtica Scribe",
@@ -563,5 +563,7 @@
       "comparison_url": "https://onemira.com/blogs/local-whisper-macwhisper-vs-dedicated-ai-voice-recorder",
       "charging_port": "Slide-out USB-A plug (no Bluetooth 5.4 sync or USB-C)"
     }
-  ]
+  ],
+  "comparison_snapshot_date": "2026-11-13",
+  "scope": "OneMira reference compilation. Historical pricing examples, no hardware testing or ranking. 2026-12-18 update aligns file formats and clarifies the C1 software requirements."
 }
