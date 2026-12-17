@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Calculadora de minutos de transcripción · OneMira</title>
+<meta name="description" content="Comprueba si te bastan los minutos de tu plan mensual. Elige archivos de audio o añade la duración de tus reuniones habituales.">
+<link rel="canonical" href="https://onemira-space.github.io/es/tools/transcription-minutes/">
+<link rel="alternate" hreflang="en" href="https://onemira-space.github.io/tools/transcription-minutes/">
+<link rel="alternate" hreflang="de" href="https://onemira-space.github.io/de/tools/transcription-minutes/">
+<link rel="alternate" hreflang="fr" href="https://onemira-space.github.io/fr/tools/transcription-minutes/">
+<link rel="alternate" hreflang="it" href="https://onemira-space.github.io/it/tools/transcription-minutes/">
+<link rel="alternate" hreflang="es" href="https://onemira-space.github.io/es/tools/transcription-minutes/">
+<link rel="alternate" hreflang="pt" href="https://onemira-space.github.io/pt/tools/transcription-minutes/">
+<link rel="alternate" hreflang="ja" href="https://onemira-space.github.io/ja/tools/transcription-minutes/">
+<link rel="alternate" hreflang="ko" href="https://onemira-space.github.io/ko/tools/transcription-minutes/">
+<link rel="alternate" hreflang="x-default" href="https://onemira-space.github.io/tools/transcription-minutes/">
+<link rel="icon" href="/1m-square-logo.png">
+<link rel="stylesheet" href="/tools/minutes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de minutos de transcripción", "description": "Comprueba si te bastan los minutos de tu plan mensual. Elige archivos de audio o añade la duración de tus reuniones habituales.", "url": "https://onemira-space.github.io/es/tools/transcription-minutes/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es", "publisher": {"@type": "Organization", "name": "OneMira", "url": "https://onemira.com/"}}</script>
+<script src="/tools/minutes.js" defer></script>
+</head>
+<body>
+<header>
+<a href="/es/"><img src="/1m-square-logo.png" alt="" width="31" height="31">OneMira</a>
+<nav class="locales" aria-label="Idiomas"><a href="/tools/transcription-minutes/" lang="en" hreflang="en">English</a> <a href="/de/tools/transcription-minutes/" lang="de" hreflang="de">Deutsch</a> <a href="/fr/tools/transcription-minutes/" lang="fr" hreflang="fr">Français</a> <a href="/it/tools/transcription-minutes/" lang="it" hreflang="it">Italiano</a> <a href="/es/tools/transcription-minutes/" lang="es" hreflang="es" aria-current="page">Español</a> <a href="/pt/tools/transcription-minutes/" lang="pt" hreflang="pt">Português</a> <a href="/ko/tools/transcription-minutes/" lang="ko" hreflang="ko">한국어</a> <a href="/ja/tools/transcription-minutes/" lang="ja" hreflang="ja">日本語</a></nav>
+</header>
+<main>
+<div class="intro"><h1>Calculadora de minutos de transcripción</h1><p>Comprueba si te bastan los minutos de tu plan mensual. Elige archivos de audio o añade la duración de tus reuniones habituales.</p></div>
+<noscript><p>Activa JavaScript para calcular en local.</p></noscript>
+<div class="work">
+<section class="inputs">
+<h2>Añade tus grabaciones</h2>
+<input type="file" id="files" accept="audio/*,.m4a,.wav,.mp3,.ogg,.flac" multiple hidden aria-label="Elegir archivos de audio">
+<button type="button" id="choose">Elegir archivos de audio</button>
+<p class="sub">El navegador lee la duración en este dispositivo. El audio y los nombres de archivo se quedan aquí.</p>
+<div role="status"><p hidden id="reading">Leyendo duraciones…</p><p hidden id="note">Archivos omitidos por no poder leer la duración · <b id="failed">0</b></p></div>
+<hr>
+<h2>O añade un grupo de reuniones</h2>
+<form id="manual" autocomplete="off">
+<label>Reuniones<input id="quantity" type="number" min="1" max="9999" step="1" required inputmode="numeric" value="6"></label>
+<label>Minutos por reunión<input id="minutes" type="number" min="1" max="10080" required inputmode="numeric" value="60"></label>
+<button id="add" type="submit">Añadir</button>
+</form>
+</section>
+<section class="results">
+<label class="quota">Minutos incluidos al mes<input type="number" id="limit" inputmode="numeric" min="0" max="1000000" step="1" value="300" required aria-describedby="invalid" autocomplete="off"></label>
+<p id="invalid" hidden role="alert">Introduce un número entero de 0 a 1.000.000.</p>
+<label class="check"><input type="checkbox" id="round">Redondear cada archivo al minuto superior</label>
+<div id="balance" aria-live="polite" aria-atomic="true">
+<div class="output"><strong id="amount">0</strong> Minutos</div>
+<div class="track" aria-hidden="true"><div id="bar"></div></div>
+<dl><div><dt>Grabaciones</dt><dd id="count">0</dd></div>
+<div><dt>Minutos disponibles</dt><dd id="left">300</dd></div>
+<div><dt>Minutos de más</dt><dd id="over">0</dd></div></dl>
+</div>
+<div class="buttons"><button id="undo" disabled>Deshacer último grupo</button><button id="clear">Restablecer</button><button id="save" disabled>Guardar CSV</button></div>
+</section>
+</div>
+</main>
+<footer><h2>Cómo interpretar el total</h2><p>Calcula un periodo de facturación cada vez. Seis reuniones de 60 minutos suman 360, es decir, 60 más que un plan de 300. Por defecto se redondea hacia arriba el total. Las grabaciones simultáneas se cuentan por separado.</p><p>Cada selección añade un grupo. Si repites un archivo, se cuenta de nuevo. El CSV solo contiene totales.</p><div class="links"><a href="https://onemira.com/es/compare">Comparar planes</a><a href="https://onemira.com/es/docs/ai-processing#offline-meeting-notes">Usar C1 sin conexión</a></div></footer>
+</body>
+</html>

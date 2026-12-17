@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>文字起こし時間の計算ツール · OneMira</title>
+<meta name="description" content="毎月の無料枠で足りるか確認できます。端末内の音声ファイルを選ぶか、定例会議の時間と回数を入力してください。">
+<link rel="canonical" href="https://onemira-space.github.io/ja/tools/transcription-minutes/">
+<link rel="alternate" hreflang="en" href="https://onemira-space.github.io/tools/transcription-minutes/">
+<link rel="alternate" hreflang="de" href="https://onemira-space.github.io/de/tools/transcription-minutes/">
+<link rel="alternate" hreflang="fr" href="https://onemira-space.github.io/fr/tools/transcription-minutes/">
+<link rel="alternate" hreflang="it" href="https://onemira-space.github.io/it/tools/transcription-minutes/">
+<link rel="alternate" hreflang="es" href="https://onemira-space.github.io/es/tools/transcription-minutes/">
+<link rel="alternate" hreflang="pt" href="https://onemira-space.github.io/pt/tools/transcription-minutes/">
+<link rel="alternate" hreflang="ja" href="https://onemira-space.github.io/ja/tools/transcription-minutes/">
+<link rel="alternate" hreflang="ko" href="https://onemira-space.github.io/ko/tools/transcription-minutes/">
+<link rel="alternate" hreflang="x-default" href="https://onemira-space.github.io/tools/transcription-minutes/">
+<link rel="icon" href="/1m-square-logo.png">
+<link rel="stylesheet" href="/tools/minutes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "文字起こし時間の計算ツール", "description": "毎月の無料枠で足りるか確認できます。端末内の音声ファイルを選ぶか、定例会議の時間と回数を入力してください。", "url": "https://onemira-space.github.io/ja/tools/transcription-minutes/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "OneMira", "url": "https://onemira.com/"}}</script>
+<script src="/tools/minutes.js" defer></script>
+</head>
+<body>
+<header>
+<a href="/ja/"><img src="/1m-square-logo.png" alt="" width="31" height="31">OneMira</a>
+<nav class="locales" aria-label="言語"><a href="/tools/transcription-minutes/" lang="en" hreflang="en">English</a> <a href="/de/tools/transcription-minutes/" lang="de" hreflang="de">Deutsch</a> <a href="/fr/tools/transcription-minutes/" lang="fr" hreflang="fr">Français</a> <a href="/it/tools/transcription-minutes/" lang="it" hreflang="it">Italiano</a> <a href="/es/tools/transcription-minutes/" lang="es" hreflang="es">Español</a> <a href="/pt/tools/transcription-minutes/" lang="pt" hreflang="pt">Português</a> <a href="/ko/tools/transcription-minutes/" lang="ko" hreflang="ko">한국어</a> <a href="/ja/tools/transcription-minutes/" lang="ja" hreflang="ja" aria-current="page">日本語</a></nav>
+</header>
+<main>
+<div class="intro"><h1>文字起こし時間の計算ツール</h1><p>毎月の無料枠で足りるか確認できます。端末内の音声ファイルを選ぶか、定例会議の時間と回数を入力してください。</p></div>
+<noscript><p>端末内で計算するにはJavaScriptを有効にしてください。</p></noscript>
+<div class="work">
+<section class="inputs">
+<h2>録音を追加</h2>
+<input type="file" id="files" accept="audio/*,.m4a,.wav,.mp3,.ogg,.flac" multiple hidden aria-label="音声ファイルを選択">
+<button type="button" id="choose">音声ファイルを選択</button>
+<p class="sub">ブラウザが端末上で長さを読み取ります。音声とファイル名は送信されません。</p>
+<div role="status"><p hidden id="reading">長さを読み取り中…</p><p hidden id="note">長さを読み取れず除外したファイル数 · <b id="failed">0</b></p></div>
+<hr>
+<h2>または会議の回数と時間を入力</h2>
+<form id="manual" autocomplete="off">
+<label>会議の回数<input id="quantity" type="number" min="1" max="9999" step="1" required inputmode="numeric" value="6"></label>
+<label>1回の分数<input id="minutes" type="number" min="1" max="10080" required inputmode="numeric" value="60"></label>
+<button id="add" type="submit">追加</button>
+</form>
+</section>
+<section class="results">
+<label class="quota">月間の利用枠（分）<input type="number" id="limit" inputmode="numeric" min="0" max="1000000" step="1" value="300" required aria-describedby="invalid" autocomplete="off"></label>
+<p id="invalid" hidden role="alert">0〜1,000,000の整数を入力してください。</p>
+<label class="check"><input type="checkbox" id="round">ファイルごとに1分未満の端数を切り上げる</label>
+<div id="balance" aria-live="polite" aria-atomic="true">
+<div class="output"><strong id="amount">0</strong> 分</div>
+<div class="track" aria-hidden="true"><div id="bar"></div></div>
+<dl><div><dt>録音数</dt><dd id="count">0</dd></div>
+<div><dt>残り時間（分）</dt><dd id="left">300</dd></div>
+<div><dt>超過分（分）</dt><dd id="over">0</dd></div></dl>
+</div>
+<div class="buttons"><button id="undo" disabled>直前の追加を取り消す</button><button id="clear">リセット</button><button id="save" disabled>CSVを保存</button></div>
+</section>
+</div>
+</main>
+<footer><h2>合計の見方</h2><p>請求期間ごとに計算します。60分の会議が6回で360分です。月300分の枠を60分超えます。初期設定では合計してから分単位で切り上げます。同時刻の録音も別々に数えます。</p><p>選択するたびに追加します。同じファイルを再度選ぶと重複して計算します。CSVには集計結果だけが入ります。</p><div class="links"><a href="https://onemira.com/ja/compare">料金プランを比較する</a><a href="https://onemira.com/ja/docs/ai-processing#offline-meeting-notes">C1をオフラインで使う</a></div></footer>
+</body>
+</html>

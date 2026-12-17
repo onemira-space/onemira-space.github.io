@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>녹음 전사 시간 계산기 · OneMira</title>
+<meta name="description" content="월 기본 제공 시간으로 충분한지 확인하세요. 기기의 음성 파일을 선택하거나 정기 회의 시간과 횟수를 입력하세요.">
+<link rel="canonical" href="https://onemira-space.github.io/ko/tools/transcription-minutes/">
+<link rel="alternate" hreflang="en" href="https://onemira-space.github.io/tools/transcription-minutes/">
+<link rel="alternate" hreflang="de" href="https://onemira-space.github.io/de/tools/transcription-minutes/">
+<link rel="alternate" hreflang="fr" href="https://onemira-space.github.io/fr/tools/transcription-minutes/">
+<link rel="alternate" hreflang="it" href="https://onemira-space.github.io/it/tools/transcription-minutes/">
+<link rel="alternate" hreflang="es" href="https://onemira-space.github.io/es/tools/transcription-minutes/">
+<link rel="alternate" hreflang="pt" href="https://onemira-space.github.io/pt/tools/transcription-minutes/">
+<link rel="alternate" hreflang="ja" href="https://onemira-space.github.io/ja/tools/transcription-minutes/">
+<link rel="alternate" hreflang="ko" href="https://onemira-space.github.io/ko/tools/transcription-minutes/">
+<link rel="alternate" hreflang="x-default" href="https://onemira-space.github.io/tools/transcription-minutes/">
+<link rel="icon" href="/1m-square-logo.png">
+<link rel="stylesheet" href="/tools/minutes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "녹음 전사 시간 계산기", "description": "월 기본 제공 시간으로 충분한지 확인하세요. 기기의 음성 파일을 선택하거나 정기 회의 시간과 횟수를 입력하세요.", "url": "https://onemira-space.github.io/ko/tools/transcription-minutes/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "OneMira", "url": "https://onemira.com/"}}</script>
+<script src="/tools/minutes.js" defer></script>
+</head>
+<body>
+<header>
+<a href="/ko/"><img src="/1m-square-logo.png" alt="" width="31" height="31">OneMira</a>
+<nav class="locales" aria-label="언어"><a href="/tools/transcription-minutes/" lang="en" hreflang="en">English</a> <a href="/de/tools/transcription-minutes/" lang="de" hreflang="de">Deutsch</a> <a href="/fr/tools/transcription-minutes/" lang="fr" hreflang="fr">Français</a> <a href="/it/tools/transcription-minutes/" lang="it" hreflang="it">Italiano</a> <a href="/es/tools/transcription-minutes/" lang="es" hreflang="es">Español</a> <a href="/pt/tools/transcription-minutes/" lang="pt" hreflang="pt">Português</a> <a href="/ko/tools/transcription-minutes/" lang="ko" hreflang="ko" aria-current="page">한국어</a> <a href="/ja/tools/transcription-minutes/" lang="ja" hreflang="ja">日本語</a></nav>
+</header>
+<main>
+<div class="intro"><h1>녹음 전사 시간 계산기</h1><p>월 기본 제공 시간으로 충분한지 확인하세요. 기기의 음성 파일을 선택하거나 정기 회의 시간과 횟수를 입력하세요.</p></div>
+<noscript><p>기기에서 계산하려면 JavaScript를 켜세요.</p></noscript>
+<div class="work">
+<section class="inputs">
+<h2>녹음 추가</h2>
+<input type="file" id="files" accept="audio/*,.m4a,.wav,.mp3,.ogg,.flac" multiple hidden aria-label="음성 파일 선택">
+<button type="button" id="choose">음성 파일 선택</button>
+<p class="sub">브라우저가 이 기기에서 재생 시간을 읽습니다. 음성과 파일명은 전송되지 않습니다.</p>
+<div role="status"><p hidden id="reading">재생 시간 확인 중…</p><p hidden id="note">시간을 읽을 수 없어 제외한 파일 수 · <b id="failed">0</b></p></div>
+<hr>
+<h2>또는 회의 일정 추가</h2>
+<form id="manual" autocomplete="off">
+<label>회의 횟수<input id="quantity" type="number" min="1" max="9999" step="1" required inputmode="numeric" value="6"></label>
+<label>회당 시간(분)<input id="minutes" type="number" min="1" max="10080" required inputmode="numeric" value="60"></label>
+<button id="add" type="submit">추가</button>
+</form>
+</section>
+<section class="results">
+<label class="quota">월 기본 제공 시간(분)<input type="number" id="limit" inputmode="numeric" min="0" max="1000000" step="1" value="300" required aria-describedby="invalid" autocomplete="off"></label>
+<p id="invalid" hidden role="alert">0부터 1,000,000까지 정수로 입력하세요.</p>
+<label class="check"><input type="checkbox" id="round">파일마다 1분 미만의 시간을 올림</label>
+<div id="balance" aria-live="polite" aria-atomic="true">
+<div class="output"><strong id="amount">0</strong> 분</div>
+<div class="track" aria-hidden="true"><div id="bar"></div></div>
+<dl><div><dt>녹음 수</dt><dd id="count">0</dd></div>
+<div><dt>남은 시간(분)</dt><dd id="left">300</dd></div>
+<div><dt>초과 시간(분)</dt><dd id="over">0</dd></div></dl>
+</div>
+<div class="buttons"><button id="undo" disabled>마지막 추가 취소</button><button id="clear">초기화</button><button id="save" disabled>CSV 저장</button></div>
+</section>
+</div>
+</main>
+<footer><h2>합계 보는 법</h2><p>결제 주기별로 계산하세요. 60분 회의가 6회라면 360분으로 월 300분을 60분 초과합니다. 기본 설정은 합산한 뒤 분 단위로 올립니다. 동시에 녹음한 파일은 따로 계산합니다.</p><p>선택할 때마다 추가됩니다. 같은 파일을 다시 선택하면 중복으로 계산됩니다. CSV에는 합계만 포함됩니다.</p><div class="links"><a href="https://onemira.com/ko/compare">요금제 비교</a><a href="https://onemira.com/ko/docs/ai-processing#offline-meeting-notes">C1 오프라인 사용법</a></div></footer>
+</body>
+</html>

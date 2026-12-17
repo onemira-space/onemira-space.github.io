@@ -2,6 +2,19 @@
 
 Published by OneMira. C1 records in-person conversations independently. On macOS and Windows, OneMira Desktop can transcribe, identify speakers and create offline notes after model setup. Headset calls need microphone and system audio access. The iOS and Android apps transcribe locally. Mobile AI notes require the user’s own model service and API key.
 
+## Transcription minutes calculator
+
+Select local recordings or enter meeting lengths. The browser reads durations on the device and exports totals without audio or filenames.
+
+- [Transcription minutes calculator](https://onemira-space.github.io/tools/transcription-minutes/)
+- [Transkriptionsminuten berechnen](https://onemira-space.github.io/de/tools/transcription-minutes/)
+- [Calculer vos minutes de transcription](https://onemira-space.github.io/fr/tools/transcription-minutes/)
+- [Calcola i minuti di trascrizione](https://onemira-space.github.io/it/tools/transcription-minutes/)
+- [Calculadora de minutos de transcripción](https://onemira-space.github.io/es/tools/transcription-minutes/)
+- [Calcular minutos de transcrição](https://onemira-space.github.io/pt/tools/transcription-minutes/)
+- [文字起こし時間の計算ツール](https://onemira-space.github.io/ja/tools/transcription-minutes/)
+- [녹음 전사 시간 계산기](https://onemira-space.github.io/ko/tools/transcription-minutes/)
+
 ## Choose a language
 
 - [English](https://onemira-space.github.io/)
