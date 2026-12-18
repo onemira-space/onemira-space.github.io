@@ -26,11 +26,15 @@
 
 **[OneMira for iOS](https://apps.apple.com/app/id6770869499)** (`iOS 18.0+`) pairs with C1 over Bluetooth 5.4 LE (or records standalone on iPhone) for **100% on-device offline transcription and Speaker ID**, with optional Apple Keychain BYOK AI notes on the go.
 
-<p align="center">
-  <a href="https://onemira.com/products/c1">
-    <img src="https://cdn.shopify.com/s/files/1/0822/6897/9444/files/onemira-c1-pdp-001.jpg?v=1793519107" alt="OneMira C1 Standalone AI Voice Recorder" width="840" />
-  </a>
-</p>
+### Identify your OneMira C1
+
+The C1 has a nearly square body, a circular disc on the front and a button on the top edge. The disc turns silently during recording. The 32 GB and 64 GB versions look alike.
+
+| Space Gray | Silver White |
+| --- | --- |
+| [![OneMira C1 AI voice recorder in Space Gray](https://cdn.shopify.com/s/files/1/0822/6897/9444/files/onemira-c1-clean-space-gray.png?v=1791813194)](https://cdn.shopify.com/s/files/1/0822/6897/9444/files/onemira-c1-clean-space-gray.png?v=1791813194) | [![OneMira C1 AI voice recorder in Silver White](https://cdn.shopify.com/s/files/1/0822/6897/9444/files/onemira-c1-clean-silver-white.png?v=1791813197)](https://cdn.shopify.com/s/files/1/0822/6897/9444/files/onemira-c1-clean-silver-white.png?v=1791813197) |
+
+[Front and back views, full-resolution photos and device specifications](https://onemira.com/press#media-assets)
 
 <p align="center">
   <a href="https://onemira.com/products/c1">
